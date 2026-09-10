@@ -1,0 +1,40 @@
+import { GameTheme } from '../types';
+
+export const THEMES: GameTheme[] = [
+  {
+    id: 'cyber',
+    name: '賽博霓虹 (Cyber Neon)',
+    background: 0x0f111e,
+    fog: 0x0f111e,
+    pole: 0x24283b,
+    ball: 0xffe600,
+    safe: 0x00d2d3,
+    deadly: 0xff3838,
+    goal: 0x1dd1a1,
+    fire: 0xff4714,
+  },
+  {
+    id: 'sunset',
+    name: '日落暖霞 (Sunset Blaze)',
+    background: 0x1a0f1d,
+    fog: 0x1a0f1d,
+    pole: 0x2e1a33,
+    ball: 0xffffff,
+    safe: 0xff793f,
+    deadly: 0x8c14fc,
+    goal: 0xffda79,
+    fire: 0xff2a55,
+  },
+  {
+    id: 'emerald',
+    name: '翡翠幻境 (Emerald Glow)',
+    background: 0x0d1b1e,
+    fog: 0x0d1b1e,
+    pole: 0x172b2f,
+    ball: 0xf5cd79,
+    safe: 0x2ed573,
+    deadly: 0xff4757,
+    goal: 0x70a1ff,
+    fire: 0xffa502,
+  },
+];

@@ -1,0 +1,6 @@
+{
+  "name": "Helix Jump - 螺旋跳躍",
+  "description": "3D Helix Jump 螺旋跳躍遊戲，支援觸控滑動、滑鼠拖曳與鍵盤操作，具備碰撞彈跳、連續穿透衝刺、版塊碎裂特效與相機追蹤。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
