@@ -37,7 +37,7 @@ export default function App() {
 
   return (
     <main className="relative w-screen h-screen overflow-hidden select-none bg-[#0f111e]">
-      {/* 3D Helix Jump Canvas */}
+      {/* 3D Spiral Drop Canvas */}
       <HelixGame
         theme={theme}
         onStatsUpdate={handleStatsUpdate}
